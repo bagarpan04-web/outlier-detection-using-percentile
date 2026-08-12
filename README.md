@@ -1,1 +1,2 @@
-# outlier-detection-using-percentile
+# outlier-detection-using-percentile 
+IQR(Inter quartile range)
